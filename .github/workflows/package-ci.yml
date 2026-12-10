@@ -18,9 +18,9 @@ permissions:
 jobs:
   package:
     if: github.event_name != 'schedule' && !inputs.drift
-    uses: getpatched/actions/.github/workflows/package-ci.yml@d9b0f8096c2af610073b677ecbd30ea4b83022ec
+    uses: getpatched/actions/.github/workflows/package-ci.yml@be8bbb002c9be0bd7f5c1b1240508fa53fadec59
     with:
-      tooling_ref: d9b0f8096c2af610073b677ecbd30ea4b83022ec
+      tooling_ref: be8bbb002c9be0bd7f5c1b1240508fa53fadec59
       paired_scan: true
   drift:
     name: Drift (${{ matrix.branch }})
@@ -29,8 +29,8 @@ jobs:
       fail-fast: false
       matrix:
         branch: ["main", "getpatched/debian-bookworm", "getpatched/debian-trixie", "getpatched/focal"]
-    uses: getpatched/actions/.github/workflows/package-ci.yml@d9b0f8096c2af610073b677ecbd30ea4b83022ec
+    uses: getpatched/actions/.github/workflows/package-ci.yml@be8bbb002c9be0bd7f5c1b1240508fa53fadec59
     with:
-      tooling_ref: d9b0f8096c2af610073b677ecbd30ea4b83022ec
+      tooling_ref: be8bbb002c9be0bd7f5c1b1240508fa53fadec59
       drift: true
       recipe_ref: refs/heads/${{ matrix.branch }}
