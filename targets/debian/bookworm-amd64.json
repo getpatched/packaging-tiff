@@ -5,61 +5,59 @@
     "distribution": "Debian",
     "release": "12",
     "codename": "bookworm",
-    "sourcePocket": "release",
+    "sourcePocket": "security",
     "architecture": "amd64"
   },
   "source": {
     "format": "3.0 (quilt)",
-    "version": "4.5.0-6+deb12u4",
-    "publication": "https://tracker.debian.org/news/1743058/accepted-tiff-450-6deb12u4-source-into-oldstable-proposed-updates/",
-    "publishedAt": "2026-04-18T17:05:05Z",
+    "version": "4.5.0-6+deb12u5",
+    "publication": "https://snapshot.debian.org/archive/debian-security/20261203T224319Z/",
+    "publishedAt": "2026-12-03T22:43:19Z",
     "descriptor": {
-      "name": "tiff_4.5.0-6+deb12u4.dsc",
-      "url": "https://snapshot.debian.org/archive/debian/20261030T000000Z/pool/main/t/tiff/tiff_4.5.0-6+deb12u4.dsc",
-      "sha256": "b32082304d725936078d687303fcf771c9ecf738b505f9a66a29e8ba282c8615",
-      "bytes": 2287
+      "name": "tiff_4.5.0-6+deb12u5.dsc",
+      "url": "https://snapshot.debian.org/file/d6e661c5bd849135e0704e06c6914e7c67b8746b",
+      "sha256": "b51c0da55295ac77ff4200d52862200f82bbc24456649534ec14412198801920",
+      "bytes": 2312
     },
     "files": [
       {
         "name": "tiff_4.5.0.orig.tar.bz2",
         "role": "upstream-source",
-        "url": "https://snapshot.debian.org/archive/debian/20261030T000000Z/pool/main/t/tiff/tiff_4.5.0.orig.tar.bz2",
+        "url": "https://snapshot.debian.org/file/72f4906f52d4fe2b852f820d163f9cd54a58b27b",
         "sha256": "638f43d7dea33948d5dee7f39572fc0194d9cc3c74195de9dd26a4388a1f880a",
         "bytes": 2050377
       },
       {
-        "name": "tiff_4.5.0-6+deb12u4.debian.tar.xz",
+        "name": "tiff_4.5.0-6+deb12u5.debian.tar.xz",
         "role": "debian-packaging",
-        "url": "https://snapshot.debian.org/archive/debian/20261030T000000Z/pool/main/t/tiff/tiff_4.5.0-6+deb12u4.debian.tar.xz",
-        "sha256": "4ee50a8cdf74a184d94e65a04f3c9de466cb0b74ef5393fb5ca65666fccb864b",
-        "bytes": 31680
+        "url": "https://snapshot.debian.org/file/91165afff30e5fb4d09ea365564263be7c2b5569",
+        "sha256": "b67bc210c9eb001332c891f89468a6a9c0e89a62f7b2bf3b548ad8d1149884d0",
+        "bytes": 35396
       }
     ],
     "signatureVerification": {
       "verified": false,
-      "note": "The signed Debian source index authenticates these descriptor and archive hashes; individual .dsc signatures have not been separately verified."
+      "note": "The signed Debian source index authenticates these hashes. The publication timestamp identifies the first archived snapshot with this version. Individual .dsc signatures have not been separately verified."
     }
   },
   "supportedSourceVersions": [
-    "4.5.0-6+deb12u4"
+    "4.5.0-6+deb12u5"
   ],
-  "packageVersion": "4.5.0-6+deb12u4+getpatched5",
-  "releaseSerial": 5,
+  "packageVersion": "4.5.0-6+deb12u5+getpatched1",
+  "releaseSerial": 1,
   "changelog": {
     "distribution": "bookworm",
     "urgency": "medium",
     "maintainer": "GetPatched Maintainers <packages@getpatched.dev>",
-    "date": "Tue, 03 Nov 2026 00:00:00 +0000"
+    "date": "Fri, 11 Dec 2026 00:00:00 +0000"
   },
   "binaryPackages": [
     "libtiff6",
     "libtiff-tools"
   ],
+  "advisoryPackages": ["libtiff-tools"],
   "patches": [
-    "cve-2025-61144-debian",
-    "cve-2026-52490-bookworm",
-    "cve-2026-12912-bookworm",
-    "cve-2026-18495-bookworm"
+    "cve-2025-61144-debian"
   ],
   "buildPatches": [],
   "releaseAccess": {
