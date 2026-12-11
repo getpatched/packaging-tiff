@@ -55,6 +55,9 @@
     "libtiff6",
     "libtiff-tools"
   ],
+  "advisoryPackages": [
+    "libtiff-tools"
+  ],
   "patches": [
     "cve-2025-61144-debian",
     "cve-2026-52490-trixie"
