@@ -14,7 +14,7 @@ These entries are development candidates, not release claims. Focal's `+getpatch
 
 The Focal build also produces `libtiff5` so `libtiff-tools` can install with its matching, versioned runtime dependency. The advisory scan scope remains `libtiff-tools`, where the patched `tiffcrop` executable is shipped.
 
-The Trixie build also produces `libtiff6` because the built `libtiff-tools` package requires the matching versioned runtime library. The advisory scan scope remains target-specific and does not expand solely because this dependency is included.
+The Trixie build also produces `libtiff6` because the built `libtiff-tools` package requires the matching versioned runtime library. The current Trixie `advisoryPackages` scope is `libtiff-tools`, matching its per-CVE package mappings; including the runtime dependency does not change which binary packages the configured CVEs affect.
 
 CVE-2025-61143 is not selected for these pinned targets. The exact hosted baselines failed `loadImage` and exited before the debug cleanup marker, with zero Memcheck errors. Upstream's v4.5.0 and v4.7.0 `tiffcrop` sources call `exit(EXIT_FAILURE)` at that failure site before cleanup. Ubuntu and Debian trackers still list the source versions as affected, so this is an applicability conflict, not a claim that the CVE is fixed or not affected. The reference patch remains in `patches/` for review, but no target applies it; re-enable it only after an exact package baseline reproduces the CVE path.
 
