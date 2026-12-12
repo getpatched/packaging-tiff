@@ -36,6 +36,8 @@ The output preserves the complete distro source version and appends `+getpatched
 
 ## Build and verification
 
+[Package CI](https://github.com/getpatched/packaging-tiff/actions/workflows/package-ci.yml) runs on pushes to `main`, `getpatched/focal`, `getpatched/debian-bookworm`, and `getpatched/debian-trixie` and builds the targets pinned at the pushed branch tip. It runs the configured tests, verifies binary installation through a temporary signed APT repository, and retains build inputs and paired scan evidence. Release verification and publication use the separate Platform workflow.
+
 The platform build runner downloads the exact `.dsc` and source archives, applies the selected backports to distro packaging, and builds target-specific Debian source and binary packages. Installed baseline checks require CVE-2025-61144 to reproduce the level-2 debug sample-buffer issue. Patched checks require the target-specific regression signature to disappear and a `tiffinfo` consumer check to pass; unrelated `tiffcrop` Memcheck warnings remain in the reports. The package-aware scan must clear the selected CVE on the candidate. Raw scanner results must also be reconciled or covered by a documented release decision before public release; a clear package-aware result does not erase a raw scanner finding. CVE-2025-61143 remains an unresolved tracker/source-path discrepancy and is not reported as fixed. The release candidate remains ineligible if any required check is missing or fails.
 
 Local recipe validation (from a checkout with the platform repository alongside it):
