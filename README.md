@@ -24,6 +24,8 @@ The output preserves the complete distro source version and appends `+getpatched
 
 ## Build and verification
 
+[Package CI](https://github.com/getpatched/packaging-tiff/actions/workflows/package-ci.yml) builds the targets pinned in each exact commit pushed to `main`, `getpatched/focal`, `getpatched/debian-bookworm`, `getpatched/debian-trixie`. It runs the configured tests, verifies binary installation through a temporary signed APT repository, and retains build inputs and paired scan evidence. Release verification and publication use the separate Platform workflow.
+
 The platform build runner downloads the exact `.dsc` and source archives, applies the selected backports to distro packaging, and builds target-specific Debian source and binary packages. Installed baseline checks reproduce CVE-2025-61144's level-2 debug sample-buffer issue and CVE-2026-52490's subdivision overflow on both Debian targets. Patched checks pass and the `tiffinfo` consumer check succeeds; unrelated `tiffcrop` Memcheck warnings remain in the reports. The package-aware scan clears three selected CVEs on Bookworm `+getpatched4` and two on Trixie `+getpatched3`; Focal `+getpatched2` covers CVE-2025-61144. Raw Trivy still reports the selected TIFF CVEs after patching in database `05a1fa5372e54059b6a7c1fc41afb812fafd9bd56a8e0ab6aa20d7f3f154ff31`; this mismatch is documented and blocks production release until reconciled or explicitly accepted. CVE-2025-61143 remains an unresolved tracker/source-path discrepancy and is not reported as fixed. No production binaries or APT indexes were published.
 
 Local recipe validation (from a checkout with the platform repository alongside it):
