@@ -34,15 +34,14 @@ The output preserves the complete distro source version and appends `+getpatched
 
 The platform build runner downloads the exact `.dsc` and source archives, applies the selected backports to distro packaging, and builds target-specific Debian source and binary packages. Historical runs on Bookworm `+deb12u4` and Trixie recorded the installed baseline and patched checks, including the `tiffinfo` consumer check. Raw Trivy findings still block release of the previously tested candidates. The `+deb12u5` Bookworm candidate needs its own build, installed checks and scans. See [EVIDENCE.md](EVIDENCE.md) for run links and scanner details.
 
-Local recipe validation (from a checkout with the platform repository alongside it):
+Local Platform verification for Focal and Trixie (from a checkout with the platform repository alongside it):
 
 ```sh
 python3 platform/scripts/build-package.py --source packaging-tiff --target ubuntu-focal-amd64 --output build/tiff-focal
-python3 platform/scripts/build-package.py --source packaging-tiff --target debian-bookworm-amd64 --output build/tiff-bookworm
 python3 platform/scripts/build-package.py --source packaging-tiff --target debian-trixie-amd64 --output build/tiff-trixie
 ```
 
-The output is a local candidate only; this recipe does not enable or perform publication.
+Bookworm uses Package CI with the two exact archive imports in `ci/debian-bookworm-amd64/archive-snapshots.json`. Platform verification requires the proposed Bookworm source version and archive imports to be reflected in Platform policy first. These checks do not publish packages.
 
 ## Licensing
 
