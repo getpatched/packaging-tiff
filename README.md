@@ -2,6 +2,10 @@
 
 GetPatched maintains selected, tested public Ubuntu and Debian package updates. This repository contains recipe metadata, patches, and regression inputs; it does not duplicate the full upstream source tree.
 
+Package CI tests the target distribution and architecture in Linux containers. The containers share the runner kernel. This recipe has no kernel-specific test matrix. [GetPatched support scope](https://github.com/getpatched/platform/blob/main/docs/project-policies.md#support-scope)
+
+[Package manifest](package-manifest.json) · [Patch metadata](patches/metadata.json)
+
 ## Candidate targets
 
 | Target | Pinned source | GetPatched version | CVE | Current status |
