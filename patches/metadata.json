@@ -317,11 +317,6 @@
               "0x112167",
               "0x118343"
             ],
-            "debian-bookworm-amd64": [
-              "0x1131E8",
-              "0x11336B",
-              "0x115EE3"
-            ],
             "debian-trixie-amd64": [
               "0x114980",
               "0x116FB2",
@@ -350,7 +345,7 @@
       "appliesTo": [
         {
           "target": "debian-bookworm-amd64",
-          "sourceVersion": "4.5.0-6+deb12u4"
+          "sourceVersion": "4.5.0-6+deb12u5"
         },
         {
           "target": "debian-trixie-amd64",
@@ -378,11 +373,6 @@
               "0x111D68",
               "0x112167",
               "0x118343"
-            ],
-            "debian-bookworm-amd64": [
-              "0x1131E8",
-              "0x11336B",
-              "0x115EE3"
             ],
             "debian-trixie-amd64": [
               "0x114980",
