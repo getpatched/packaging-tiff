@@ -1,3 +1,9 @@
+# Bookworm amd64 baseline signature · 13 December 2026
+
+[Attempt 1](https://github.com/getpatched/platform/actions/runs/49071857619/attempts/1) and [attempt 2](https://github.com/getpatched/platform/actions/runs/49071857619/attempts/2) both failed the baseline gate at recipe commit `35c46b3cd5bd4d8402c776f1bdad19cbd97b05d5`. Both installed Debian `4.5.0-6+deb12u5` and recorded the same ordered three-frame signature for the existing `tiffcrop-debug-sample-bounds` check. The metadata lacked that target. The older `deb12u4` signature does not match.
+
+The target-specific metadata records the repeated observation. The existing baseline predicate accepts each saved check with that signature. Both original reports still record `passed=false`. Reversing the frame order or substituting a zero exit status fails. The failed attempts do not count as release evidence. Require a fresh Platform verification of the merged recipe, including the independent scan images and patched assertions.
+
 # CVE-2026-18495 — Debian Bookworm amd64
 
 - **Hosted verification:** [run 41604393283](https://github.com/getpatched/platform/actions/runs/41604393283) passed using package recipe commit `8d842d44c49116b8c5d231b4b80246296eb77757` and candidate `4.5.0-6+deb12u4+getpatched5` from the exact Debian Bookworm source `4.5.0-6+deb12u4`.
