@@ -312,6 +312,11 @@
           ],
           "baselineExpectation": "On the exact nine-sample separate-planar RGB/extra fixture and level-2 debug command, the installed baseline must report its target-specific 8-byte uninitialised-value stack signature and a nonzero Memcheck summary (exit 97). The ordered three-frame signatures were captured from the exact installed baseline package for each configured target. This binary-specific runtime signal does not symbolize the stack-array boundary.",
           "baselineStackSignatures": {
+            "debian-bookworm-amd64": [
+              "0x1132E8",
+              "0x11346B",
+              "0x115FE3"
+            ],
             "ubuntu-focal-amd64": [
               "0x111D68",
               "0x112167",
@@ -369,6 +374,11 @@
           ],
           "baselineExpectation": "On the exact nine-sample separate-planar RGB/extra fixture and level-2 debug command, the installed baseline must report its target-specific 8-byte uninitialised-value stack signature and a nonzero Memcheck summary (exit 97). The ordered three-frame signatures were captured from the exact installed baseline package for each configured target. This binary-specific runtime signal does not symbolize the stack-array boundary.",
           "baselineStackSignatures": {
+            "debian-bookworm-amd64": [
+              "0x1132E8",
+              "0x11346B",
+              "0x115FE3"
+            ],
             "ubuntu-focal-amd64": [
               "0x111D68",
               "0x112167",
