@@ -1,0 +1,6 @@
+{
+  "operation": "release",
+  "version": "4.1.0+git191117-2ubuntu0.20.04.14+getpatched2",
+  "commit": "274ab555ed19a9afe95bc93c30067a1b1e02c0f1",
+  "run": "https://github.com/getpatched/packaging-tiff/actions/runs/49069989797/attempts/1"
+}
