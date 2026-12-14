@@ -1,6 +1,0 @@
-{
-  "operation": "release",
-  "version": "4.7.0-3+deb13u3+getpatched3",
-  "commit": "40971b7eb8064d613aa3ab5ebf9658969253824f",
-  "run": "https://github.com/getpatched/packaging-tiff/actions/runs/49069771248/attempts/1"
-}
